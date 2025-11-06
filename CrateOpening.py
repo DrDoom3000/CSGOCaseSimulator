@@ -1,10 +1,3 @@
-#To Do:
-#Add Fracture Case
-#Add Chroma 3 Case
-#Add Gamma 2 Case
-#Add Operation Wildfire Case
-#Rolling row (+animation?)
-#Add GUI
 import random
 import time
 import threading
